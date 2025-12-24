@@ -1,0 +1,64 @@
+Personae
+Persona 1 : Particulier
+
+Nom : Maria Cohen
+Âge : 35 ans
+Profession : Cadre en entreprise
+Besoins : Optimiser son temps, réduire le gaspillage alimentaire, avoir des suggestions de recettes.
+Freins : Budget limité pour les appareils high-tech, inquiétude quant à la sécurité des données.
+
+Lors de ma recherche j'ai trouver la perle rare malgré mon budget limité.
+Effectivement je souhaitais me procurer un frigo intelligent mais à moindre coût, tout en assurant mes besoins.
+La flexibilité des services grace a toutes les options possible du Smart & Smile j'ai pu configurer un produit optimale au rapport qualité 
+prix me permettant d'avoir un écran tactile connecté à internet ainsi que le contrôle via une application Smart and Smile.
+J'ai juste a scanner les codes barres lorsque je range mes courses pour être prévenu avant la péremption et de plus,
+je peux décider de combien de temps avant grâce à l'application qui m'alerte directement ainsi que sur l'écran tactile du Smart & Smile.
+Avec les produits présents dans le frigo grâce au scannage du code-barres, il me propose différentes recettes.  
+Je craignais aussi pour la sécurité de mes données, mais j'ai été rassuré en apprenant que Smart & Smile utilise un chiffrement sécurisé et est conforme au RGPD. De plus, je peux désactiver la connexion Internet si je le souhaite.
+
+
+
+Persona 2 : Professionnel
+
+Nom : Mohammed idir
+Âge : 45 ans
+Profession : Gérant de restaurant
+Besoins : Gestion efficace des stocks, réduction des coûts, maintenance simplifiée.
+Freins : complexité technique, inquiétude de la sécurité des données.
+
+Capteur d'humidité pour contrôler les constantes d'humidité et donc les potentiels proliférations des bactéries et Mycélium.
+Permettant une optimisation de la conservation mais aussi la sécurité alimentaire.
+Caméra de sécurité interieur du frigo permet un contrôle visuel des produits notamment les fruits et légumes.
+La connection entre le frigo et l'application professionnelle permet une continuité et une optimisation des dates de péremption.
+En effet lors de ma commande mon Bon et de commande est retranscrit directement au Smart & Smile, il me suffit de rentrer le bon de livraison
+dans mon application pour validation du suivi des produits. Le tout connecté sur nos appareils nous alerte en temps réel de chaque évènement
+ou alerte. Grâce a cela j'ai n'ai plus besoin de faire d'énorme manutention ni affecter du personnel tout les jours pour cela, ce qui est un gain de temps et gain financier indéniable.
+Si le frigo tombe en panne, je suis rassuré que la maintenance est simplifié grâce à des tests qui s'effectue plusieurs fois par jours et les stocks dans une data et envoie une alerte si non conformité.
+Je craignais aussi pour la sécurité de mes données, mais j'ai été rassuré en apprenant que Smart & Smile utilise un chiffrement sécurisé et est conforme au RGPD. De plus, je peux désactiver la connexion Internet si je le souhaite.
+Le tout est très facile d'utilisation grâce une interface simple et intuitive
+
+
+
+Persona 3 : Client Réticent
+
+Nom : Jean Lefebvre
+Âge : 60 ans
+Profession : Retraité
+Besoins : Simplicité d’utilisation, fiabilité.
+Freins : Méfiance envers les nouvelles technologies ainsi que leur prix, sensibilité aux prix, complexité technique, inquiétude de la sécurité des données.
+
+À 60 ans, je dois avouer que les nouvelles technologies me font un peu peur. J'ai toujours utilisé un frigo classique, et l'idée de passer à un frigo connecté me semblait compliquée et coûteuse. Mais quand ma fille m'a offert un Smart & Smile pour mon anniversaire, j'ai décidé de lui donner une chance… et je ne le regrette pas !
+
+J'ai été surpris par la simplicité d'utilisation. Pas besoin d'être un génie de l'informatique pour le faire fonctionner. Il suffit de le brancher, et hop, c'est parti ! L'écran tactile est intuitif et les instructions sont claires. Même moi, qui ne suis pas très à l'aise avec les nouvelles technologies, j'ai pu le configurer en un rien de temps.
+Ce qui m'a vraiment touché, c'est la façon dont ce frigo m'aide au quotidien. Par exemple, l'autre jour, il m'a rappelé que mon yaourt allait bientôt périmer, ce qui m'a évité de le jeter. C'est très pratique pour éviter le gaspillage et faire des économies.
+
+De plus avec sa grande modularité j'ai pu ajuster mes options en fonction de mes besoins et finance.
+
+Je craignais aussi pour la sécurité de mes données, mais j'ai été rassuré en apprenant que Smart & Smile utilise un chiffrement sécurisé et est conforme au RGPD . Cela me donne une vraie tranquillité d'esprit.
+
+Et puis, il y a ce petit côté rassurant : le frigo maintient une température optimale et m'alerte si la porte reste ouverte trop longtemps. C'est comme avoir un petit assistant à la maison qui veille sur mes aliments.
+
+Bref, Smart & Smile a su me convaincre. C'est un frigo intelligent qui convient même à ceux qui ne sont pas très à l'aise avec la technologie. C'est simple, fiable et abordable. Un vrai coup de cœur pour moi !
+
+
+
